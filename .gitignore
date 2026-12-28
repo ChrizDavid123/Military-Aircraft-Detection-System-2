@@ -1,0 +1,8 @@
+# Aircraft datasets
+aircraft_dataset_new/
+*military*aircraft*data*/
+
+# Training checkpoints
+checkpoints/
+*.pth
+*.pt
