@@ -29,7 +29,7 @@ DATASET_ROOT = "aircraft_dataset_new"
 IMAGE_SIZE = 512
 
 BATCH_SIZE = 1
-NUM_EPOCHS = 3
+NUM_EPOCHS = 10
 
 LEARNING_RATE = 0.001
 MOMENTUM = 0.9
@@ -47,7 +47,7 @@ MAX_VAL_SAMPLES = 50
 # Keep this True for your initial test.
 # Change to False for the full dataset.
 
-TEST_MODE = True
+TEST_MODE = False
 
 if not TEST_MODE:
     MAX_TRAIN_SAMPLES = None

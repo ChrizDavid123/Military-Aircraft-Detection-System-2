@@ -19,7 +19,7 @@ NUM_CLASSES = 115
 
 # Set to 0.0 initially to inspect all returned detections.
 # Increase to 0.1 or 0.5 after evaluating performance.
-CONF_THRESHOLD = 0.0
+CONF_THRESHOLD = 0.2
 
 MAX_IMAGES = 5
 
